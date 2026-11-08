@@ -32,13 +32,6 @@ ordering = "AFTER"
 side = "BOTH"
 
 [[dependencies.${modId}]]
-modId = "jei"
-type = "optional"
-versionRange = "[${jeiVersion},)"
-ordering = "AFTER"
-side = "CLIENT"
-
-[[dependencies.${modId}]]
 modId = "jade"
 type = "optional"
 versionRange = "[${jadeVersion},)"

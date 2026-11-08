@@ -1,0 +1,96 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.5.0-all/aca6g93cdtcf0oapcfka748qh/gradle-9.5.0/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+📕Setting up project through AlmostGradle v2.2.0 ...
+	* Project Version        -> 1.21.1-6.0.0
+	* Project Group          -> pie.ilikepiefoo
+	* Minecraft Version      -> 1.21.1
+	* Mod Id                 -> kubejsadditions
+	* Mod Name               -> KubeJS Additions
+	* Mod Version            -> 6.0.0
+📕Applied buildconfig output under: pie.ilikepiefoo.BuildConfig
+📕Applying test configurations:
+	* Test Mod               -> false
+	* Game Tests             -> false
+	* Test Framework         -> false
+	* JUnit                  -> true
+📕Generated run configs:
+	* Client
+	* Server
+
+> Task :createMinecraftArtifacts
+Loaded 128 artifacts from /root/home/forks/kubejs-addons/KubeJSAdditions/build/tmp/createMinecraftArtifacts/nfrt_artifact_manifest.properties
+[1m*** Started working on [4mdownloadJson[0m[0m
+ [1m[92m✓[0m Completed [4mdownloadJson[0m in 0.07s
+[1m*** Started working on [4mdownloadClientMappings[0m[0m
+[1m*** Started working on [4mdownloadClient[0m[0m
+[1m*** Started working on [4mdownloadServer[0m[0m
+ [1m[92m✓[0m Completed [4mdownloadClient[0m in 0.07s
+ [1m[92m✓[0m Completed [4mdownloadServer[0m in 0.07s
+ [1m[92m✓[0m Completed [4mdownloadClientMappings[0m in 0.08s
+[1m*** Started working on [4mmergeMappings[0m[0m
+ [1m[92m♻[0m Used cache of [4mmergeMappings[0m in 0.00s
+[1m*** Started working on [4mstripClient[0m[0m
+ [1m[92m♻[0m Used cache of [4mstripClient[0m in 0.00s
+[1m*** Started working on [4mextractServer[0m[0m
+ [1m[92m♻[0m Used cache of [4mextractServer[0m in 0.00s
+[1m*** Started working on [4mstripServer[0m[0m
+ [1m[92m♻[0m Used cache of [4mstripServer[0m in 0.00s
+[1m*** Started working on [4mmerge[0m[0m
+ [1m[92m♻[0m Used cache of [4mmerge[0m in 0.01s
+[1m*** Started working on [4mrename[0m[0m
+ [1m[92m♻[0m Used cache of [4mrename[0m in 0.00s
+[1m*** Started working on [4mdecompile[0m[0m
+ ↳ Running external tool org.vineflower:vineflower:1.10.1
+Last lines of /root/home/forks/kubejs-addons/KubeJSAdditions/build/tmp/neoformruntime/20261107-133556_decompile/console_output.txt:
+------------------------------------------------------------
+ooltips$TooltipWither!
+WARN:    net/minecraft/world/level/storage/loot/functions/ToggleTooltips$TooltipWither: TooltipWither abstract static MEMBER of net/minecraft/world/level/storage/loot/functions/ToggleTooltips
+WARN:    net/minecraft/world/level/storage/loot/functions/ToggleTooltips: TooltipWither private abstract static MEMBER of net/minecraft/world/level/storage/loot/functions/ToggleTooltips
+WARN:  Inconsistent inner class entries for net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider$Getter!
+WARN:    net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider$1: Getter private abstract static MEMBER of net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider
+WARN:    net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider$Getter: Getter abstract static MEMBER of net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider
+WARN:  Changing mapping to net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider$Getter -> Getter abstract static MEMBER of net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider
+WARN:  Inconsistent inner class entries for net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider$Getter!
+WARN:    net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider$Getter: Getter abstract static MEMBER of net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider
+WARN:    net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider: Getter private abstract static MEMBER of net/minecraft/world/level/storage/loot/providers/nbt/ContextNbtProvider
+WARN:  Inconsistent inner class entries for net/minecraft/world/ticks/LevelTicks$PosAndContainerConsumer!
+WARN:    net/minecraft/world/ticks/LevelTicks$PosAndContainerConsumer: PosAndContainerConsumer abstract static MEMBER of net/minecraft/world/ticks/LevelTicks
+WARN:    net/minecraft/world/ticks/LevelTicks: PosAndContainerConsumer private abstract static MEMBER of net/minecraft/world/ticks/LevelTicks
+
+------------------------------------------------------------
+Total runtime: 27.60s
+
+net.neoforged.neoform.runtime.graph.NodeExecutionException: Node action for decompile failed
+	at net.neoforged.neoform.runtime.engine.NeoFormEngine.runNode(NeoFormEngine.java:612)
+	at net.neoforged.neoform.runtime.engine.NeoFormEngine.lambda$getWaitCondition$5(NeoFormEngine.java:558)
+	at java.base/java.util.concurrent.CompletableFuture$AsyncRun.run(CompletableFuture.java:1804)
+	at java.base/java.util.concurrent.ThreadPerTaskExecutor$TaskRunner.run(ThreadPerTaskExecutor.java:314)
+	at java.base/java.lang.VirtualThread.run(VirtualThread.java:329)
+Caused by: java.lang.RuntimeException: Failed to execute tool
+	at net.neoforged.neoform.runtime.actions.ExternalJavaToolAction.run(ExternalJavaToolAction.java:206)
+	at net.neoforged.neoform.runtime.engine.NeoFormEngine.runNode(NeoFormEngine.java:601)
+	... 4 more
+
+> Task :createMinecraftArtifacts FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':createMinecraftArtifacts' (registered in build file 'build.gradle.kts').
+> Process 'command '/root/.gradle/jdks/eclipse_adoptium-21-amd64-linux.2/bin/java'' finished with non-zero exit value 1
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 51s
+1 actionable task: 1 executed

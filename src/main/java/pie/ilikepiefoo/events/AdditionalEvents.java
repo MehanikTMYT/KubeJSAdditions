@@ -6,7 +6,6 @@ import dev.latvian.mods.kubejs.event.EventHandler;
 import dev.latvian.mods.kubejs.event.EventTargetType;
 import dev.latvian.mods.kubejs.event.TargetedEventHandler;
 import net.neoforged.fml.ModList;
-import pie.ilikepiefoo.events.custom.ArchEventRegisterEventJS;
 
 public interface AdditionalEvents {
     EventGroup GROUP = EventGroup.of("CommonAddedEvents");
@@ -24,7 +23,6 @@ public interface AdditionalEvents {
             .requiredTarget(EventTargetType.STRING);
     TargetedEventHandler<String> ARCH_SERVER_EVENT_HANDLER = ARCH_EVENTS.server("handleServer", () -> ProxyEventJS.class)
             .requiredTarget(EventTargetType.STRING);
-    EventHandler ARCH_EVENT_REGISTER = ARCH_EVENTS.startup("registry", () -> ArchEventRegisterEventJS.class);
 
     static void register(EventGroupRegistry registry) {
         registry.register(GROUP);

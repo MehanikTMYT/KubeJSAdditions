@@ -1,0 +1,43 @@
+WARNING: A restricted method in java.lang.System has been called
+WARNING: java.lang.System::load has been called by net.rubygrapefruit.platform.internal.NativeLibraryLoader in an unnamed module (file:/root/.gradle/wrapper/dists/gradle-9.5.0-all/aca6g93cdtcf0oapcfka748qh/gradle-9.5.0/lib/native-platform-0.22-milestone-29.jar)
+WARNING: Use --enable-native-access=ALL-UNNAMED to avoid a warning for callers in this module
+WARNING: Restricted methods will be blocked in a future release unless native access is enabled
+
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.5.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Daemon will be stopped at the end of the build 
+
+> Configure project :
+📕Setting up project through AlmostGradle v2.2.0 ...
+	* Project Version        -> 1.21.1-6.0.0
+	* Project Group          -> pie.ilikepiefoo
+	* Minecraft Version      -> 1.21.1
+	* Mod Id                 -> kubejsadditions
+	* Mod Name               -> KubeJS Additions
+	* Mod Version            -> 6.0.0
+📕Applied buildconfig output under: pie.ilikepiefoo.BuildConfig
+📕Applying test configurations:
+	* Test Mod               -> false
+	* Game Tests             -> false
+	* Test Framework         -> false
+	* JUnit                  -> true
+📕Generated run configs:
+	* Client
+	* Server
+
+> Task :createMinecraftArtifacts FAILED
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':createMinecraftArtifacts' (registered in build file 'build.gradle.kts').
+> Error while evaluating property 'artifactManifestEntries' of task ':createMinecraftArtifacts'.
+   > You must specify a URL for a Maven repository.
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 16s
+1 actionable task: 1 executed

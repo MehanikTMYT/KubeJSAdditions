@@ -24,12 +24,6 @@ almostgradle.setup {
     withAccessTransformerValidation = !runningInCI
 
     recipeViewers {
-        jei {
-            runConfig = true
-            mode = LoadingMode.API
-            version = project.property("jeiVersion").toString()
-            minecraftVersion = project.property("minecraftVersion").toString()
-        }
     }
 
     tests {
@@ -66,17 +60,10 @@ repositories {
         }
     }
 
-    maven {
-        setUrl("https://maven.architectury.dev/")
-        content {
-            includeGroup("dev.architectury")
-        }
-    }
 
     maven {
         setUrl("https://maven.blamejared.com")
         content {
-            includeGroup("mezz.jei")
             includeGroup("snownee.jade")
         }
     }
@@ -93,7 +80,6 @@ dependencies {
     api("dev.latvian.mods:kubejs-neoforge:${property("kubejsVersion")}")
     interfaceInjectionData("dev.latvian.mods:kubejs-neoforge:${property("kubejsVersion")}")
 
-    api("dev.architectury:architectury-neoforge:${property("architecturyVersion")}")
     api("curse.maven:jade-324717:${property("jadeFileId")}")
 }
 
@@ -113,10 +99,8 @@ unifiedPublishing {
             optional {
                 curseforge = "architectury"
                 curseforge = "jade"
-                curseforge = "jei"
                 modrinth = "architectury"
                 modrinth = "jade"
-                modrinth = "jei"
             }
         }
 
